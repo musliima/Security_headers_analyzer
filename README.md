@@ -1,6 +1,6 @@
-# 🛡️ HTTP Security Header Analyzer
+# HTTP Security Header Analyzer
 
-A lightweight Python CLI tool that analyzes HTTP response headers to identify missing security configurations on websites.
+Python CLI tool that analyzes HTTP response headers to identify missing security configurations on websites.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Security](https://img.shields.io/badge/Web-Security-green)
@@ -96,7 +96,3 @@ Each report includes the website, timestamp, header names, statuses, and values.
 Built to practice Python automation, HTTP fundamentals, web security, error handling, and structured data processing.
 
 > **Note:** This tool checks header presence, not whether the header values are securely configured. Missing headers do not necessarily indicate exploitable vulnerabilities.
-
----
-
-*Built with Python as part of my cybersecurity learning journey.*
