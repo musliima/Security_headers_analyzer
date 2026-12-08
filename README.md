@@ -8,13 +8,13 @@ Python CLI tool that analyzes HTTP response headers to identify missing security
 
 ## ✨ Features
 
-- 🔍 Analyze 10 HTTP security headers
-- 🛡️ Detect missing security headers
-- 📊 Export results to CSV and JSON
-- 🕒 Record scan timestamps
-- 🌐 Automatically add HTTPS to URLs
-- ⚠️ Handle connection errors and timeouts
-- 📋 Display a scan summary
+- Analyze 10 HTTP security headers
+- Detect missing security headers
+- Export results to CSV and JSON
+- Record scan timestamps
+- Automatically add HTTPS to URLs
+- Handle connection errors and timeouts
+- Display a scan summary
 
 ## 🛠️ Technologies
 
